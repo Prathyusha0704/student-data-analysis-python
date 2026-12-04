@@ -1,0 +1,28 @@
+
+====================================
+     STUDENT DATA ANALYSIS REPORT
+====================================
+
+Total Students: 10
+
+Average Marks: 86.11
+
+Maximum Marks: 95.0
+
+Minimum Marks: 72.0
+
+Average Age: 20.44
+
+Average Attendance: 90.22%
+
+Top Performing Student: Kiran
+
+Best Performing Department: ECE
+
+Total Missing Values Initially: 3
+
+Missing values were handled using mean imputation.
+
+====================================
+          END OF REPORT
+====================================
